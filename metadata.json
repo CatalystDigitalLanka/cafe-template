@@ -1,0 +1,6 @@
+{
+  "name": "Catalyst Café",
+  "description": "Catalyst Café Portfolio: A modern, responsive design for a boutique café showcasing warm, inviting UI, a dynamic menu, reviews, and interactive mapping.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
